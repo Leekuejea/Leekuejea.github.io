@@ -229,6 +229,12 @@ p a:hover {
   line-height: 1.6;
 }
 
+/* 행 제목 옆 짧은 표시 (예: 준비 중) */
+.row span small {
+  display: inline;
+  margin-left: 0.6em;
+}
+
 a.row:hover span {
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, var(--muted) 30%, transparent);

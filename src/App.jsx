@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { content, projects } from './content.jsx'
+import { content, notes, projects } from './content.jsx'
 import { pickLang } from './lang.js'
 
 const languages = [
@@ -73,6 +73,21 @@ export default function App() {
                   </Row>
                 )
               })}
+            </div>
+          </section>
+
+          <section aria-labelledby="notes-heading">
+            <h2 id="notes-heading">{t.notesHeading}</h2>
+            <div className="rows">
+              {notes.map((note) => (
+                <div className="row" key={note.ko}>
+                  <span>
+                    {note[lang]}
+                    {!note.slug && <small>{t.comingSoon}</small>}
+                  </span>
+                  <small>{note.topics[lang]}</small>
+                </div>
+              ))}
             </div>
           </section>
         </div>

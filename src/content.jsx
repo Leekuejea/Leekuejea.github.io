@@ -26,6 +26,8 @@ export const content = {
     experienceHeading: '경험 · 수상',
     experience: ['창업 아이디어 경진대회 최우수상', 'Flutter/Firebase 앱 개발 및 출시'],
     projectsHeading: '프로젝트',
+    notesHeading: 'AI 노트',
+    comingSoon: '준비 중',
   },
   en: {
     name: 'Kuejea Lee',
@@ -52,6 +54,8 @@ export const content = {
       'Built and released an app with Flutter/Firebase',
     ],
     projectsHeading: 'Projects',
+    notesHeading: 'AI Notes',
+    comingSoon: 'Coming soon',
   },
 }
 
@@ -73,4 +77,17 @@ export const projects = [
   { ko: 'LG Aimers', en: 'LG Aimers', tags: ['AI', 'Data Science'] },
   { ko: '데이터·AI를 활용한 물가 예측 경진대회 (농산물)', en: 'Data & AI Price Forecasting Competition (Agricultural Products)', tags: ['AI', 'Data Science'] },
   { ko: 'K리그-서울시립대 공개 AI 경진대회 (알고리즘)', en: 'K League–University of Seoul Open AI Competition (Algorithm)', tags: ['AI', 'Data Science'] },
+]
+
+// AI 공부 노트 챕터. topics는 오른쪽 작은 글씨. slug가 비어 있으면 "준비 중"으로 표시된다.
+// 글을 쓰면 slug를 채운다 (글 페이지는 아직 없다).
+export const notes = [
+  { ko: '머신러닝 기초', en: 'ML Fundamentals', topics: { ko: '회귀·분류, 경사하강, 정규화', en: 'Regression, classification, gradient descent' }, slug: '' },
+  { ko: '딥러닝 기초', en: 'Deep Learning Basics', topics: { ko: 'MLP, 역전파, 최적화', en: 'MLP, backpropagation, optimization' }, slug: '' },
+  { ko: '비전', en: 'Vision', topics: { ko: 'CNN, YOLO', en: 'CNN, YOLO' }, slug: '' },
+  { ko: '시퀀스와 어텐션', en: 'Sequence & Attention', topics: { ko: 'RNN, LSTM, Attention, Transformer', en: 'RNN, LSTM, Attention, Transformer' }, slug: '' },
+  { ko: '파운데이션 모델', en: 'Foundation Models', topics: { ko: 'GPT, ViT·CLIP, VLM', en: 'GPT, ViT·CLIP, VLM' }, slug: '' },
+  { ko: '그래프', en: 'Graphs', topics: { ko: 'GNN, GAT', en: 'GNN, GAT' }, slug: '' },
+  { ko: '생성 모델', en: 'Generative Models', topics: { ko: 'AE, VAE, GAN, Diffusion', en: 'AE, VAE, GAN, Diffusion' }, slug: '' },
+  { ko: '로봇 정책', en: 'Robot Policy', topics: { ko: '모방 학습, Diffusion Policy, VLA', en: 'Imitation learning, Diffusion Policy, VLA' }, slug: '' },
 ]
