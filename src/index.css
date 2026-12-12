@@ -33,12 +33,12 @@
 :root {
   /* 항상 다크(먹색) 하나만 쓴다. 기기 설정과 상관없다. */
   color-scheme: dark;
-  --bg: #1b1a19;
+  --bg: #1c1b19;
   --text: #e8e5df;
   --heading: #f4f1eb;
   --secondary: #cbc6be;
   --muted: #aaa59e;
-  --surface: #242321;
+  --surface: rgb(244 241 235 / 0.04);
   --line: color-mix(in srgb, var(--text) 18%, transparent);
   --pad: clamp(1.25rem, 3.4vw, 3.25rem);
   --font-reading: 'Iowan Old Style Local', 'Iowan Old Style', 'Palatino Linotype', Palatino,
@@ -48,7 +48,9 @@
 }
 
 html {
-  background: var(--bg);
+  /* 먹색 한지: 이음매 없는 1600px 타일을 절반 크기로 반복한다 (레티나에서 선명).
+     이 위 요소에 불투명 배경을 깔면 한지가 가려진다. */
+  background: var(--bg) url('/hanji.webp') 0 0 / 800px 800px repeat;
   -webkit-text-size-adjust: 100%;
 }
 
