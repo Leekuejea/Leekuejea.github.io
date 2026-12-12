@@ -73,6 +73,17 @@ section + section {
   margin-bottom: 0;
 }
 
+p a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--muted) 30%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+p a:hover {
+  text-decoration-color: currentColor;
+}
+
 .label {
   margin-bottom: 1.3rem;
   padding-bottom: 0.8rem;
