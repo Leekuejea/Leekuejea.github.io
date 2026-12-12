@@ -1,10 +1,7 @@
 // 내용은 여기만 고치면 된다. 우측 사진은 public/photo.jpg 파일을 바꾼다.
 const experience = [
-  'n8n AI Agent 해커톤 최우수상',
   '창업 아이디어 경진대회 최우수상',
   'Flutter/Firebase 앱 개발 및 출시',
-  'LG Aimers 수료',
-  'UMC 수료',
 ]
 
 // 순서를 바꾸려면 줄만 옮기면 된다. tags는 오른쪽 작은 글씨, href를 넣으면 행 전체가 링크가 된다.
