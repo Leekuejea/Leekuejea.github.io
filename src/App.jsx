@@ -78,7 +78,8 @@ export default function App() {
         </div>
 
         <aside className="visual">
-          <img src="/photo.jpg" alt={t.name} />
+          {/* public/photo.jpg 가 없으면 빈 칸(배경색)만 보인다. 파일을 넣으면 사진이 나온다. */}
+          <img src="/photo.jpg" alt={t.name} onError={(e) => (e.currentTarget.hidden = true)} />
         </aside>
       </div>
     </main>
